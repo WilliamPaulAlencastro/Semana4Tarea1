@@ -1,0 +1,17 @@
+﻿# Binarios y compilados
+[Bb]in/
+[Oo]bj/
+.vs/
+.vscode/
+
+# Configuraciones de usuario
+*.user
+*.suo
+
+# Archivos de base de datos local
+*.db
+*.sqlite
+*.sdf
+
+# Logs y temporales
+*.log
